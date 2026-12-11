@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS OBject Vending Machine</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <div class="machine">
+        <h1>Snack-O-Matic 3000</h1>
+
+        <!-- screen display -->
+        <div class="display">
+            <p class="status-message">Insert coins to begien</p>
+            <p>Balance: $<span id="balance-display">0.00</span></p>
+        </div>
+        <!-- Coin Slot -->
+
+        <div class="controls">
+            <button id="add-dollar">Insert $1.00</button>
+            <button id="refund-btn">Refund</button>
+        </div>
+
+        <!-- Product Grid (Populated by JS) -->
+        <div id="inventory-grid"></div>
+
+    </div>
+
+    <script src="./script/main.js"></script>
+</body>
+</html>
